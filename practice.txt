@@ -1,1 +1,2 @@
 Git practice from EPAM course
+edited practice.txt file
